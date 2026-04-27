@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-gray-800 bg-white;
+  }
+  h1 { @apply text-3xl md:text-4xl font-bold text-gray-900 leading-tight; }
+  h2 { @apply text-2xl font-bold text-gray-900; }
+  h3 { @apply text-xl font-semibold text-gray-900; }
+  p  { @apply leading-relaxed text-gray-700; }
+}
